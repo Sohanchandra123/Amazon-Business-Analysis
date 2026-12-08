@@ -52,8 +52,7 @@ End-to-end analysis of an Amazon-style e-commerce business: **20,000+ sales reco
 ├── data/                    # Source CSVs, one per table
 │   ├── category.csv  customers.csv  sellers.csv  products.csv
 │   ├── orders.csv    order_items.csv  payments.csv
-│   ├── shipping.csv  inventory.csv
-│   └── dataset.csv          # denormalised sales extract used for EDA
+│   └── shipping.csv  inventory.csv
 ├── LICENSE
 └── README.md
 ```
