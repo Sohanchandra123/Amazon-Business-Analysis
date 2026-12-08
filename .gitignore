@@ -1,0 +1,15 @@
+# Office / BI temp and lock files
+~$*
+*.tmp
+.~lock.*
+*.pbix.bak
+
+# Environments & secrets
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
